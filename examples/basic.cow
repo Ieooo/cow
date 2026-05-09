@@ -1,0 +1,4 @@
+// CowLang 基本测试 - Hello World
+fn main(): void {
+    print("Hello, CowLang!");
+}

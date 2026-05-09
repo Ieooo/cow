@@ -1,0 +1,32 @@
+// CowLang 函数测试
+fn add(a: int, b: int): int {
+    return a + b;
+}
+
+fn factorial(n: int): int {
+    if n <= 1 {
+        return 1;
+    }
+    return n * factorial(n - 1);
+}
+
+fn is_even(n: int): bool {
+    if n % 2 == 0 {
+        return true;
+    }
+    return false;
+}
+
+fn main(): void {
+    // 函数调用
+    let result: int = add(3, 7);
+    print(result);
+
+    // 递归函数
+    let fact5: int = factorial(5);
+    print(fact5);
+
+    // 返回 bool 的函数
+    let even: bool = is_even(4);
+    print(even);
+}

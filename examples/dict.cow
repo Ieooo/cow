@@ -1,0 +1,24 @@
+// CowLang 字典测试
+fn main(): void {
+    // 定义字典
+    let scores: string:int = {"alice": 90, "bob": 85};
+
+    // 打印字典
+    print(scores);
+
+    // 访问字典元素
+    let alice_score: int = scores["alice"];
+    print(alice_score);
+
+    // 修改字典元素
+    scores["bob"] = 95;
+    print(scores["bob"]);
+
+    // 获取字典长度
+    let n: int = len(scores);
+    print(n);
+
+    // 检查键是否存在
+    let has_alice: bool = has(scores, "alice");
+    print(has_alice);
+}

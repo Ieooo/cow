@@ -1,0 +1,30 @@
+// CowLang 算术和逻辑运算测试
+fn main(): void {
+    // 整数运算
+    let a: int = 10;
+    let b: int = 3;
+    print(a + b);   // 13
+    print(a - b);   // 7
+    print(a * b);   // 30
+    print(a / b);   // 3
+    print(a % b);   // 1
+
+    // 浮点运算
+    let x: float = 10.0;
+    let y: float = 3.0;
+    print(x + y);   // 13.0
+    print(x / y);   // 3.333...
+
+    // 逻辑运算
+    let t: bool = true;
+    let f: bool = false;
+    print(t && f);  // false
+    print(t || f);  // true
+    print(!f);      // true
+
+    // 比较运算
+    print(a > b);   // true
+    print(a < b);   // false
+    print(a == 10); // true
+    print(a != b);  // true
+}

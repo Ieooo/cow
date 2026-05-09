@@ -1,0 +1,13 @@
+// CowLang include 测试
+include "math_utils.cow";
+
+fn main(): void {
+    // 使用 include 的函数
+    let a: int = -10;
+    let b: int = 20;
+
+    print(abs_val(a));
+    print(max(a, b));
+    print(min(a, b));
+    print(power(2, 10));
+}

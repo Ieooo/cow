@@ -1,0 +1,21 @@
+// CowLang 数组测试
+fn main(): void {
+    // 定义数组
+    let arr: int[] = [10, 20, 30, 40, 50];
+
+    // 打印数组
+    print(arr);
+
+    // 访问数组元素
+    let first: int = arr[0];
+    print(first);
+
+    // 修改数组元素
+    arr[1] = 99;
+    print(arr[1]);
+
+    // 获取数组长度
+    let n: int = len(arr);
+    print("length:");
+    print(n);
+}

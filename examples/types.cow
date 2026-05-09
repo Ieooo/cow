@@ -1,0 +1,12 @@
+// CowLang 类型测试 - 基本类型和变量
+fn main(): void {
+    let x: int = 42;
+    let y: float = 3.14;
+    let flag: bool = true;
+    let name: string = "CowLang";
+
+    print(x);
+    print(y);
+    print(flag);
+    print(name);
+}
